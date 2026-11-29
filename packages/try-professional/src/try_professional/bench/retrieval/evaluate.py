@@ -1,4 +1,4 @@
-"""Skill-retrieval benchmark: recall@5 for the same skills, queried in five languages.
+"""Skill-retrieval benchmark: recall@5 for the same skills, queried in multiple languages.
 
 Needs no LLM key. Thresholds are chosen on the dev split and only reported on heldout,
 so the heldout number stays an honest estimate.
@@ -13,7 +13,7 @@ from typing import Any
 
 import yaml
 
-LANGUAGES = ("en", "id", "es", "zh", "ar")
+LANGUAGES = ("en", "id", "es", "zh", "ar", "fr")
 Ranker = Callable[[str], list[tuple[str, float]]]
 
 

@@ -20,3 +20,7 @@ queries:
   - {language: ar, split: dev, text: "كم قمرًا لإبريق شاي جدتي"}
   - {language: ar, split: heldout, text: "وصفة حساء الرعد المجمد"}
   - {language: ar, split: heldout, text: "علم سمكتي الذهبية صفير الجاز"}
+  - {language: fr, split: dev, text: "flocon violet en pantoufles à ressort"}
+  - {language: fr, split: dev, text: "combien de lunes orbitent autour de ma théière"}
+  - {language: fr, split: heldout, text: "recette de la soupe aux éclairs surgelés"}
+  - {language: fr, split: heldout, text: "apprends à mon poisson rouge à siffler du jazz"}

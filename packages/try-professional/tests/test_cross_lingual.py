@@ -54,12 +54,12 @@ def test_fresh_english_queries_meet_the_target(catalog: SkillCatalog) -> None:
     assert result.recall_at_5 >= TARGET, result.misses
 
 
-def test_overall_recall_does_not_regress(catalog: SkillCatalog) -> None:
+def test_original_five_languages_recall_does_not_regress(catalog: SkillCatalog) -> None:
     results = evaluate(_rank(catalog), "heldout")
-    assert sum(r.top5 for r in results.values()) >= 90
+    assert sum(results[language].top5 for language in ("en", "id", "es", "zh", "ar")) >= 90
 
 
-def test_the_same_skill_is_found_from_all_five_languages(catalog: SkillCatalog) -> None:
+def test_the_same_skill_is_found_from_all_languages(catalog: SkillCatalog) -> None:
     rank = _rank(catalog)
     for skill in ("privacy-policy", "market-sizing", "support-macro"):
         for language in LANGUAGES:
