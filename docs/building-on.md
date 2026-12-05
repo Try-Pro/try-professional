@@ -99,7 +99,7 @@ company.runs()  # every run, newest first
 
 - **Skills:** `skill-customs` installs, scans, and pins third-party skills. `trypro skills --help`.
 - **Playbooks:** each level of role, CEO, manager, and staff, works from a playbook in `_playbooks/`. They're internal for now.
-- **Another runtime:** copy `adapters/template/`, and implement the interface in `adapters/base.py`. It's experimental, and [an issue tracks Hermes](https://github.com/goranai/try-professional/issues?q=is%3Aissue+label%3Aadapter).
+- **Another runtime:** copy `adapters/template/`, and implement the interface in `adapters/base.py`. It's experimental, and [an issue tracks Hermes](https://github.com/Try-Pro/try-professional/issues?q=is%3Aissue+label%3Aadapter).
 
 ## An example
 

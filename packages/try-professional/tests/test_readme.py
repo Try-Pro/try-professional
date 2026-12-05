@@ -22,8 +22,8 @@ def test_the_packaged_readme_is_up_to_date() -> None:
 
 def test_images_point_at_raw_files_and_links_at_pages() -> None:
     text = package_readme.packaged("![demo](docs/assets/demo.svg) [guide](docs/x.md) [faq](#faq) [pypi](https://p)")
-    assert "raw.githubusercontent.com/goranai/try-professional/main/docs/assets/demo.svg?sanitize=true" in text
-    assert "https://github.com/goranai/try-professional/blob/main/docs/x.md" in text
+    assert "raw.githubusercontent.com/Try-Pro/try-professional/main/docs/assets/demo.svg?sanitize=true" in text
+    assert "https://github.com/Try-Pro/try-professional/blob/main/docs/x.md" in text
     assert "[faq](#faq)" in text and "[pypi](https://p)" in text
 
 

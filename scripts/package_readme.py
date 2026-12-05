@@ -14,8 +14,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "https://github.com/goranai/try-professional"
-RAW = "https://raw.githubusercontent.com/goranai/try-professional/main"
+REPO = "https://github.com/Try-Pro/try-professional"
+RAW = "https://raw.githubusercontent.com/Try-Pro/try-professional/main"
 _IMAGE = re.compile(r"!\[([^\]]*)\]\((?!https?://)([^)]+)\)")
 _LINK = re.compile(r"(?<!!)\[([^\]]*)\]\((?!https?://|#)([^)]+)\)")
 
