@@ -1,0 +1,46 @@
+# French retrieval queries. Not yet reviewed by a native speaker.
+language: fr
+review:
+  status: unreviewed
+  reviewer: null
+queries:
+  - {skill: seo-audit, split: dev, text: "Pourquoi mes clients ne trouvent-ils pas ma boutique sur Google ?"}
+  - {skill: seo-audit, split: heldout, text: "Regarde ce qui empêche nos pages de remonter dans les résultats de recherche."}
+  - {skill: code-review, split: dev, text: "Tu peux relire mes changements avant que je les fusionne ?"}
+  - {skill: code-review, split: heldout, text: "Y a-t-il un risque à accepter cette demande de fusion telle quelle ?"}
+  - {skill: invoice-gen, split: dev, text: "Prépare la facture du client en faisant apparaître la TVA."}
+  - {skill: invoice-gen, split: heldout, text: "Il me faut la facture de ce mois-ci avec la date limite de paiement."}
+  - {skill: contract-check, split: dev, text: "Est-ce que certaines clauses de cet accord me désavantagent ?"}
+  - {skill: contract-check, split: heldout, text: "À quoi est-ce que je m'engage en signant ce contrat de partenariat ?"}
+  - {skill: docker-deploy, split: dev, text: "Mets cette appli en ligne sur notre serveur à partir de son image Docker."}
+  - {skill: docker-deploy, split: heldout, text: "Déploie la nouvelle image en production en prévoyant un retour à la version précédente."}
+  - {skill: ux-interview, split: dev, text: "Quelles questions poser aux gens qui utilisent notre appli pour comprendre leurs difficultés ?"}
+  - {skill: ux-interview, split: heldout, text: "D'après ces entretiens avec nos utilisateurs, à quel moment se sont-ils sentis perdus ?"}
+  - {skill: social-calendar, split: dev, text: "Répartis nos publications Instagram et TikTok sur les quatre semaines à venir."}
+  - {skill: social-calendar, split: heldout, text: "Qu'est-ce qu'on publie sur nos réseaux le mois prochain, et à quelles dates ?"}
+  - {skill: budget-forecast, split: dev, text: "Vu nos dépenses actuelles, combien va-t-on dépenser au cours des trois prochains mois ?"}
+  - {skill: budget-forecast, split: heldout, text: "Est-ce qu'on risque de dépasser le budget prévu pour le trimestre ?"}
+  - {skill: unit-test-gen, split: dev, text: "Ajoute des tests pour vérifier le comportement de ce module Python."}
+  - {skill: unit-test-gen, split: heldout, text: "Aucun test ne couvre cette fonction, peux-tu en écrire ?"}
+  - {skill: security-scan, split: dev, text: "Est-ce que nos dépendances contiennent des failles déjà connues ?"}
+  - {skill: security-scan, split: heldout, text: "Vérifie si des avis de sécurité concernent les versions des bibliothèques qu'on utilise."}
+  - {skill: privacy-policy, split: dev, text: "Rédige la page qui explique aux visiteurs ce qu'on fait de leurs données personnelles."}
+  - {skill: privacy-policy, split: heldout, text: "Il nous faut un texte pour le site précisant quelles informations on conserve sur les utilisateurs et pourquoi."}
+  - {skill: license-audit, split: dev, text: "La licence de cette bibliothèque libre nous autorise-t-elle à vendre notre logiciel ?"}
+  - {skill: license-audit, split: heldout, text: "Parmi nos dépendances, y en a-t-il dont les conditions interdisent un usage commercial ?"}
+  - {skill: ci-pipeline, split: dev, text: "Fais en sorte que les tests se lancent à chaque envoi de code sur le dépôt."}
+  - {skill: ci-pipeline, split: heldout, text: "Automatise la compilation du projet et les vérifications à chaque demande de fusion."}
+  - {skill: incident-postmortem, split: dev, text: "Explique pourquoi le site est tombé en panne hier soir, sans chercher de coupable."}
+  - {skill: incident-postmortem, split: heldout, text: "Fais le bilan de l'interruption de service et des mesures à prendre pour éviter qu'elle se reproduise."}
+  - {skill: newsletter, split: dev, text: "Prépare le courriel de la semaine pour nos abonnés."}
+  - {skill: newsletter, split: heldout, text: "Rassemble les nouvelles du mois dans le prochain envoi à notre liste de diffusion."}
+  - {skill: press-release, split: dev, text: "Comment annoncer notre lancement aux journalistes ?"}
+  - {skill: press-release, split: heldout, text: "Rédige le texte officiel à transmettre à la presse pour la sortie du produit."}
+  - {skill: sales-proposal, split: dev, text: "Prépare une offre pour l'entreprise qui envisage de devenir cliente."}
+  - {skill: sales-proposal, split: heldout, text: "Mets par écrit la solution et les tarifs que nous proposons à ce prospect."}
+  - {skill: market-sizing, split: dev, text: "Combien de clients potentiels ce nouveau produit pourrait-il toucher ?"}
+  - {skill: market-sizing, split: heldout, text: "Quel chiffre d'affaires ce marché pourrait-il représenter au total ?"}
+  - {skill: support-macro, split: dev, text: "Prépare des réponses types pour les réclamations qui reviennent tout le temps."}
+  - {skill: support-macro, split: heldout, text: "Notre équipe d'assistance voudrait des modèles de réponse pour les demandes les plus fréquentes."}
+  - {skill: meeting-notes, split: dev, text: "À partir de cette transcription, indique qui doit faire quoi et pour quand."}
+  - {skill: meeting-notes, split: heldout, text: "Résume la réunion de ce matin et relève les actions à suivre."}

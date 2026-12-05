@@ -70,7 +70,7 @@ def test_artifact_schemas_have_not_drifted() -> None:
 
 
 class TestQueryFiles:
-    LANGUAGES = ("en", "id", "es", "zh", "ar")
+    LANGUAGES = ("en", "id", "es", "zh", "ar", "fr")
 
     def _queries(self, language: str) -> dict[str, Any]:
         loaded: dict[str, Any] = yaml.safe_load(
