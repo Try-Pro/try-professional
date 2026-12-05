@@ -1,8 +1,8 @@
 # Try Professional
 
 [![PyPI](https://img.shields.io/pypi/v/try-professional)](https://pypi.org/project/try-professional/)
-[![CI](https://github.com/goranai/try-professional/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/goranai/try-professional/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/github/license/goranai/try-professional)](LICENSE)
+[![CI](https://github.com/Try-Pro/try-professional/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Try-Pro/try-professional/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/github/license/Try-Pro/try-professional)](LICENSE)
 [![Python](https://img.shields.io/pypi/pyversions/try-professional)](https://pypi.org/project/try-professional/)
 
 **An agent, but a company.** You talk to the CEO. Managers split the work, workers do it with real tools, QA and managers check it, and the CEO answers you. Every role is a full agent, with its own memory and skills.
@@ -352,9 +352,9 @@ On DeepSeek through the API runner, the one small command that finished took 25,
 ## Getting help
 
 - **Something isn't working:** run `trypro doctor`. It says what's wrong and how to fix it.
-- **To report a bug:** [open one](https://github.com/goranai/try-professional/issues/new?template=bug_report.yml), and paste the output of `trypro doctor --report`. It holds versions and check results, and no keys, paths, or names.
-- **Skills for your industry:** [ask here](https://github.com/goranai/try-professional/issues/new?template=skill_request.yml).
-- **Questions, and companies you've built:** [Discussions](https://github.com/goranai/try-professional/discussions).
+- **To report a bug:** [open one](https://github.com/Try-Pro/try-professional/issues/new?template=bug_report.yml), and paste the output of `trypro doctor --report`. It holds versions and check results, and no keys, paths, or names.
+- **Skills for your industry:** [ask here](https://github.com/Try-Pro/try-professional/issues/new?template=skill_request.yml).
+- **Questions, and companies you've built:** [Discussions](https://github.com/Try-Pro/try-professional/discussions).
 - **To help:** [your first pull request](CONTRIBUTING.md#your-first-pull-request).
 
 ## FAQ
@@ -401,7 +401,7 @@ In a rough order, which [your feedback can change](docs/roadmap-v0.2.md):
 - **Mixed models per role,** such as Haiku for reviewers and Sonnet for the work, measured against all Sonnet and all Haiku. [Its design is written](docs/research/mixed_models/DESIGN.md).
 - **Quality on cheap models,** through self-refinement.
 - **A Claude Code plugin,** if it can keep roles separate, to make setup shorter.
-- **More runtimes.** Hermes and others. There's no Hermes adapter yet, and `skill-customs`' guide for it hasn't been tried on a real install. ["Add support for <runtime>" issues](https://github.com/goranai/try-professional/issues?q=is%3Aissue+is%3Aopen+label%3Aadapter) are open to anyone.
+- **More runtimes.** Hermes and others. There's no Hermes adapter yet, and `skill-customs`' guide for it hasn't been tried on a real install. ["Add support for <runtime>" issues](https://github.com/Try-Pro/try-professional/issues?q=is%3Aissue+is%3Aopen+label%3Aadapter) are open to anyone.
 - **Dreaming,** where a company consolidates what it learned.
 
 ## Learn more

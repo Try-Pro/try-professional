@@ -38,10 +38,10 @@ anthropic = ["anthropic>=2,<3"]
 mcp = ["mcp>=2,<3"]
 
 [project.urls]
-Homepage = "https://github.com/goranai/try-professional"
-Repository = "https://github.com/goranai/try-professional"
-Documentation = "https://github.com/goranai/try-professional#quickstart"
-Issues = "https://github.com/goranai/try-professional/issues"
+Homepage = "https://github.com/Try-Pro/try-professional"
+Repository = "https://github.com/Try-Pro/try-professional"
+Documentation = "https://github.com/Try-Pro/try-professional#quickstart"
+Issues = "https://github.com/Try-Pro/try-professional/issues"
 
 [project.scripts]
 trypro = "try_professional.cli:main"

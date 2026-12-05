@@ -4,7 +4,7 @@ The lockfile, license, and pinning layer for agent skills.
 
 Agent skills are folders of instructions, and sometimes scripts, that you download from strangers and give to an agent. `skill-customs` records exactly what you installed, from which commit, under which license, and how far you trust it, the way a lockfile does for code. It works with any agent framework and has one dependency, PyYAML.
 
-**The scanner is a tripwire for importing third-party skills, not a full audit.** Its verdicts are for a person to read, not for anything to obey. It has been run on about 1,450 skills, on Linux, and [what that found](https://github.com/goranai/try-professional/blob/main/docs/research/scanner/README.md) shaped 0.1.1 and 0.1.2. It doesn't compete on scanning: a static scanner ships as the default, and other scanners plug in. Use the best one you can find.
+**The scanner is a tripwire for importing third-party skills, not a full audit.** Its verdicts are for a person to read, not for anything to obey. It has been run on about 1,450 skills, on Linux, and [what that found](https://github.com/Try-Pro/try-professional/blob/main/docs/research/scanner/README.md) shaped 0.1.1 and 0.1.2. It doesn't compete on scanning: a static scanner ships as the default, and other scanners plug in. Use the best one you can find.
 
 ```text
 GitHub ─► fetch by full SHA ─► license gate ─► scan ─► skills.lock
@@ -178,6 +178,6 @@ skill-customs discover --categories categories.yaml --out candidates.json
 
 ## Status
 
-Pre-release. Part of the [Try Professional](https://github.com/goranai/try-professional) repository, and usable entirely without it.
+Pre-release. Part of the [Try Professional](https://github.com/Try-Pro/try-professional) repository, and usable entirely without it.
 
 MIT licensed.

@@ -1,6 +1,6 @@
 # Security
 
-**Please report a vulnerability privately:** use [GitHub's private vulnerability reporting](https://github.com/goranai/try-professional/security/advisories/new), not a public issue. This is a preview maintained by a small team, so expect a reply within about a week.
+**Please report a vulnerability privately:** use [GitHub's private vulnerability reporting](https://github.com/Try-Pro/try-professional/security/advisories/new), not a public issue. This is a preview maintained by a small team, so expect a reply within about a week.
 
 ## What counts
 

@@ -6,7 +6,7 @@ from .flow import Proposal
 from .provision import RoleMatch
 from .templates import load_template
 
-SKILL_REQUEST_URL = "https://github.com/goranai/try-professional/issues/new?template=skill_request.yml"
+SKILL_REQUEST_URL = "https://github.com/Try-Pro/try-professional/issues/new?template=skill_request.yml"
 # The line below which a role need counts as a gap is 0.35. A match a little above it is worth a second look.
 LOW_CONFIDENCE_SCORE = 0.40
 THIN_COVERAGE_PERCENT = 50

@@ -1,8 +1,8 @@
 # Try Professional
 
 [![PyPI](https://img.shields.io/pypi/v/try-professional)](https://pypi.org/project/try-professional/)
-[![CI](https://github.com/goranai/try-professional/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/goranai/try-professional/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/github/license/goranai/try-professional)](LICENSE)
+[![CI](https://github.com/Try-Pro/try-professional/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Try-Pro/try-professional/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/github/license/Try-Pro/try-professional)](LICENSE)
 [![Python](https://img.shields.io/pypi/pyversions/try-professional)](https://pypi.org/project/try-professional/)
 
 **An agent, but a company.** You talk to the CEO. Managers split the work, workers do it with real tools, QA and managers check it, and the CEO answers you. Every role is a full agent, with its own memory and skills.
@@ -46,13 +46,13 @@ Whatever the agent, `gh` and `git` run what only reads, and git's work on local 
 
 ## Demo
 
-![A real run in Claude Code: setting up, designing a catering company, approving it, one command, and its deliverables](https://raw.githubusercontent.com/goranai/try-professional/main/docs/assets/demo.svg?sanitize=true)
+![A real run in Claude Code: setting up, designing a catering company, approving it, one command, and its deliverables](https://raw.githubusercontent.com/Try-Pro/try-professional/main/docs/assets/demo.svg?sanitize=true)
 
-A real run on 2026-11-08, on Sonnet through Claude Code. Waiting is cut, and each cut says how long it was. Long output is shortened, and marked. Claude Code ran non-interactively, and a script answered the real review screen, standing in for the person who approves. [How it was recorded](https://github.com/goranai/try-professional/blob/main/docs/research/demo/README.md).
+A real run on 2026-11-08, on Sonnet through Claude Code. Waiting is cut, and each cut says how long it was. Long output is shortened, and marked. Claude Code ran non-interactively, and a script answered the real review screen, standing in for the person who approves. [How it was recorded](https://github.com/Try-Pro/try-professional/blob/main/docs/research/demo/README.md).
 
 ## What a company makes
 
-These are real, from [the journey](https://github.com/goranai/try-professional/blob/main/docs/research/journey/README.md). This catering company was designed from one line, "a catering business that delivers office lunches", and approved:
+These are real, from [the journey](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/README.md). This catering company was designed from one line, "a catering business that delivers office lunches", and approved:
 
 ```text
 Catering
@@ -79,7 +79,7 @@ Mon Chicken pilaf | 11.50 | 345.00
 WEEK TOTAL | 55.50 | 1,665.00
 ```
 
-It says what it doesn't know: prices are placeholders, and the allergen notes are for a kitchen to confirm. [The whole menu](https://github.com/goranai/try-professional/blob/main/docs/research/journey/deliverables/catering/large/operations-menu-planner-wp1-t1.md), and [its index](https://github.com/goranai/try-professional/blob/main/docs/research/journey/deliverables/catering/large/index.md).
+It says what it doesn't know: prices are placeholders, and the allergen notes are for a kitchen to confirm. [The whole menu](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/deliverables/catering/large/operations-menu-planner-wp1-t1.md), and [its index](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/deliverables/catering/large/index.md).
 
 It works in the command's language. For a banana-chip business in Indonesia, asked about shipping to Surabaya, a reply that names no rate it doesn't have:
 
@@ -88,7 +88,7 @@ Halo Kak, terima kasih sudah menghubungi kami! Kami kirim ke Surabaya. Besar ong
 dan kurir yang dipilih. ...
 ```
 
-[The whole reply](https://github.com/goranai/try-professional/blob/main/docs/research/journey/deliverables/umkm-snacks/small/customer-care-care-lead-wp1-t1.md), and [a two-week Instagram plan in Indonesian](https://github.com/goranai/try-professional/blob/main/docs/research/journey/deliverables/umkm-snacks/large/marketing-campaign-writer-wp1-t1.md).
+[The whole reply](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/deliverables/umkm-snacks/small/customer-care-care-lead-wp1-t1.md), and [a two-week Instagram plan in Indonesian](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/deliverables/umkm-snacks/large/marketing-campaign-writer-wp1-t1.md).
 
 ## Quickstart
 
@@ -196,7 +196,7 @@ A company starts with the roles you approved. When its work shows one is missing
 
 ## Build on Try Professional
 
-A company can be a part of your own agent. The Python API is **stable** across 0.x minor versions; the MCP tools and the adapter interface are **experimental**. [What's stable, the Claude Code path, custom roles, and extending it](https://github.com/goranai/try-professional/blob/main/docs/building-on.md).
+A company can be a part of your own agent. The Python API is **stable** across 0.x minor versions; the MCP tools and the adapter interface are **experimental**. [What's stable, the Claude Code path, custom roles, and extending it](https://github.com/Try-Pro/try-professional/blob/main/docs/building-on.md).
 
 ```python
 from try_professional import Company
@@ -212,18 +212,18 @@ company.add_role(
 company.setup_claude_code()  # then, in Claude Code: /company <goal>
 ```
 
-[`examples/claude-code-agent`](https://github.com/goranai/try-professional/blob/main/examples/claude-code-agent/) has a `delegate()` tool your agent can call, to hand a goal to the company through Claude Code and read back what it made. Approving a company the AI designed, and answering a run's questions, stay with a person.
+[`examples/claude-code-agent`](https://github.com/Try-Pro/try-professional/blob/main/examples/claude-code-agent/) has a `delegate()` tool your agent can call, to hand a goal to the company through Claude Code and read back what it made. Approving a company the AI designed, and answering a run's questions, stay with a person.
 
 ## Multi-agent orchestration for Claude Code
 
 Each piece of work has one owner, gets reviewed, and leaves an audit log you can verify. Each role runs as its own subagent, which sees only its own assignment, memory, and skills. The rules that matter are enforced by code, not by asking a model nicely.
 
 - **A company from one description**, adapted from five industry templates, in any language. It proposes, and a person approves.
-- **Skills from GitHub, vetted first.** `skill-customs` pins each one to a commit and checks its license and content, and a model judges which ones fit each role. It can also be used [on its own](https://github.com/goranai/try-professional/blob/main/packages/skill-customs/README.md).
+- **Skills from GitHub, vetted first.** `skill-customs` pins each one to a commit and checks its license and content, and a model judges which ones fit each role. It can also be used [on its own](https://github.com/Try-Pro/try-professional/blob/main/packages/skill-customs/README.md).
 - **A permanent company.** Roles have their own memory, departments and the company have shared memory, and later commands get the finished work of earlier ones.
 - **Every role is a full agent.** In Claude Code, each role works with the shell, `git` and `gh`, files, and the web, and Claude Code asks you before commands unless you allow them. `trypro agents claude-code --sandboxed` takes those tools away, for a company that should only write documents.
 - **Reviews that can't be skipped.** QA reviews everything. A Legal department is optional, and off unless the business needs one: then its review is triggered by what the work is, whatever a model declares.
-- **Rules held by code.** Work must report on every item of its brief. Reviews can't approve with blockers. Unmet criteria and unverified claims reach you even if a final report leaves them out. There's no token limit unless you set one: a company works until the job is done. It does stop, and say why, when a role keeps going in circles: 24 model calls with nothing moving, or 3 hand-ins refused in a row. To cap spending, set `max_tokens_per_small_command` and `max_tokens_per_run` under `pipeline.budget` in `org/org.yaml`, and a command stops at them and asks you. [Tests play a misbehaving model](https://github.com/goranai/try-professional/blob/main/packages/try-professional/tests/test_misbehaving_model.py) against these.
+- **Rules held by code.** Work must report on every item of its brief. Reviews can't approve with blockers. Unmet criteria and unverified claims reach you even if a final report leaves them out. There's no token limit unless you set one: a company works until the job is done. It does stop, and say why, when a role keeps going in circles: 24 model calls with nothing moving, or 3 hand-ins refused in a row. To cap spending, set `max_tokens_per_small_command` and `max_tokens_per_run` under `pipeline.budget` in `org/org.yaml`, and a command stops at them and asks you. [Tests play a misbehaving model](https://github.com/Try-Pro/try-professional/blob/main/packages/try-professional/tests/test_misbehaving_model.py) against these.
 - **No group chat.** Specialists keep their own job and memory, and you talk only to the CEO. Roles never message each other: work moves through the hierarchy as hand-ins, so there's nothing to loop on. The CEO uses the fewest roles that can do it well, a head asks another department only for what its own roles can't do, and says why, work can't be handed back, and independent work runs at the same time. Every run reports its minutes, calls, tokens, and extra rounds, so you can see what it cost.
 - **Real separation over MCP.** Each role's server shows it only its own assignment, memory, and skills, and the session's server can't do a role's work.
 - **It learns from what happened.** Whatever the work, what the company sends out is tracked with who it went to, and what came of it, with the reason, goes back to every role that worked on it. The next job for that client, repository, or site starts from it. [How](#when-it-works-on-its-own)
@@ -249,7 +249,7 @@ CEO: the final report, in your language
 deliverables/<run-id>/index.md, and an audit log
 ```
 
-1. **Design.** Claude Code calls the `trypro` tools to adapt one of five industry templates to your business, and to match skills to roles. [`skill-customs`](https://github.com/goranai/try-professional/blob/main/packages/skill-customs/README.md) pins each skill to a commit, and checks its license and content.
+1. **Design.** Claude Code calls the `trypro` tools to adapt one of five industry templates to your business, and to match skills to roles. [`skill-customs`](https://github.com/Try-Pro/try-professional/blob/main/packages/skill-customs/README.md) pins each skill to a commit, and checks its license and content.
 2. **Approve.** You read the proposal and approve it in a terminal. No model can do this.
 3. **Roles.** Approving, in a folder `trypro setup claude-code` set up, writes one subagent per role. Each has Claude Code's own tools, and a server bound to that role, which gives it only its own assignment, memory, and skills. `trypro agents claude-code` writes them again after a company changes.
 4. **Commands.** Your session only coordinates. It can see who's next, and it can't read an assignment or submit anything. A small command goes straight to one role, and a large one is planned by department heads.
@@ -260,12 +260,12 @@ deliverables/<run-id>/index.md, and an audit log
 
 | Model | How | Result |
 |---|---|---|
-| `claude-sonnet-5-5` for every role, and `claude-haiku-5-5` for matching skills | Claude Code 2.1.319 on Windows 11, through MCP, each role as its own process with only that role's server | 9 of 9 commands finished, on 3 businesses. All 108 artifacts were recorded as coming from the right role's own server. [Details](https://github.com/goranai/try-professional/blob/main/docs/research/journey/README.md) |
-| `claude-sonnet-5-5` for every role | `/company` in one Claude Code session, each role as a subagent, on a business kept out of all training | One prompt to a company, a command, and a later related command that followed the first. All 23 artifacts came from the right role's own server. It passed on its sixth run, and the fifth stopped at the token limit. [Every run](https://github.com/goranai/try-professional/blob/main/docs/research/journey/README.md#acceptance-journey) |
-| `claude-haiku-5-5` for every role, and for the session | 0.6.3: `/company` in Claude Code, seven everyday jobs, three times each | **21 of 21 finished**, from 1.3 minutes and $0.014 for a customer reply to 5.2 minutes and $0.11 for content that needs research, at list price. [Details](https://github.com/goranai/try-professional/blob/main/docs/research/efficiency/README.md#063-on-haiku-through-claude-code-21-runs-21-finished) |
-| `claude-haiku-5-5` for every role, and for the session | 0.1.x: `/company` in Claude Code, on the acceptance journey, twice | **0 of 6 commands finished.** Each stopped for a person after its rework limit, or because earlier work wasn't approved. Isolation held: 90 artifacts, none claimed. Its reviewers caught 22 of 22 seeded flaws, and sent back 2 of 4 clean documents. [Details](https://github.com/goranai/try-professional/blob/main/docs/research/haiku/README.md) |
-| `deepseek-v4.1-flash-1017` | API runner | `check-model`: usable with caveats. **The same small command finished once in three runs**, and the other two blocked. [Why](https://github.com/goranai/try-professional/blob/main/docs/research/journey/deepseek-diagnosis.md) |
-| `step-5-preview` | API runner, 0.6.0 | Real jobs, with the shell and the web: **4 of 5 finished**, including one using `gh` and one in Indonesian. [Details](https://github.com/goranai/try-professional/blob/main/docs/research/cheap_models/README.md) |
+| `claude-sonnet-5-5` for every role, and `claude-haiku-5-5` for matching skills | Claude Code 2.1.319 on Windows 11, through MCP, each role as its own process with only that role's server | 9 of 9 commands finished, on 3 businesses. All 108 artifacts were recorded as coming from the right role's own server. [Details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/README.md) |
+| `claude-sonnet-5-5` for every role | `/company` in one Claude Code session, each role as a subagent, on a business kept out of all training | One prompt to a company, a command, and a later related command that followed the first. All 23 artifacts came from the right role's own server. It passed on its sixth run, and the fifth stopped at the token limit. [Every run](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/README.md#acceptance-journey) |
+| `claude-haiku-5-5` for every role, and for the session | 0.6.3: `/company` in Claude Code, seven everyday jobs, three times each | **21 of 21 finished**, from 1.3 minutes and $0.014 for a customer reply to 5.2 minutes and $0.11 for content that needs research, at list price. [Details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/efficiency/README.md#063-on-haiku-through-claude-code-21-runs-21-finished) |
+| `claude-haiku-5-5` for every role, and for the session | 0.1.x: `/company` in Claude Code, on the acceptance journey, twice | **0 of 6 commands finished.** Each stopped for a person after its rework limit, or because earlier work wasn't approved. Isolation held: 90 artifacts, none claimed. Its reviewers caught 22 of 22 seeded flaws, and sent back 2 of 4 clean documents. [Details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/haiku/README.md) |
+| `deepseek-v4.1-flash-1017` | API runner | `check-model`: usable with caveats. **The same small command finished once in three runs**, and the other two blocked. [Why](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/deepseek-diagnosis.md) |
+| `step-5-preview` | API runner, 0.6.0 | Real jobs, with the shell and the web: **4 of 5 finished**, including one using `gh` and one in Indonesian. [Details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/cheap_models/README.md) |
 
 Those are the only models tested. The test suite runs on a scripted model, on Linux, macOS, and Windows.
 
@@ -273,7 +273,7 @@ Those are the only models tested. The test suite runs on a scripted model, on Li
 
 ## Do reviews catch flawed work?
 
-We put flawed documents into real runs over MCP, and counted how many reviewers rejected for that flaw. [How it ran, and every verdict](https://github.com/goranai/try-professional/blob/main/docs/research/qa_gates/README.md).
+We put flawed documents into real runs over MCP, and counted how many reviewers rejected for that flaw. [How it ran, and every verdict](https://github.com/Try-Pro/try-professional/blob/main/docs/research/qa_gates/README.md).
 
 | Flaw | Caught, on the current review rules |
 |---|---|
@@ -322,16 +322,16 @@ Those ran before reviews got stricter, which adds rework. The acceptance run on 
 | Indonesian snacks: one customer reply | 0.1.1 | 6 | 38 | 26,900 | 98,229 | 5,209 | $0.17 |
 | | 0.1.2 | 6 | 36 | 25,166 | 88,716 | 4,624 | $0.16 |
 
-The last one has a real round of rework on its work in 0.1.2, so it saved little. One run of each, so expect some spread. [Details](https://github.com/goranai/try-professional/blob/main/docs/research/small_commands/README.md).
+The last one has a real round of rework on its work in 0.1.2, so it saved little. One run of each, so expect some spread. [Details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/small_commands/README.md).
 
-A hierarchy spends more than one agent would. On the small commands measured above, reviews alone took 42% to 59% of the output tokens ([data](https://github.com/goranai/try-professional/blob/main/docs/research/small_commands/results.json)). No comparison with a flat setup has been measured yet. [The benchmark](https://github.com/goranai/try-professional/blob/main/docs/research/benchmark/README.md) is designed, reviewed for bias, and frozen, and it will be run in a later version.
+A hierarchy spends more than one agent would. On the small commands measured above, reviews alone took 42% to 59% of the output tokens ([data](https://github.com/Try-Pro/try-professional/blob/main/docs/research/small_commands/results.json)). No comparison with a flat setup has been measured yet. [The benchmark](https://github.com/Try-Pro/try-professional/blob/main/docs/research/benchmark/README.md) is designed, reviewed for bias, and frozen, and it will be run in a later version.
 
-On DeepSeek through the API runner, the one small command that finished took 25,020 tokens: [details](https://github.com/goranai/try-professional/blob/main/docs/research/journey/check_model_deepseek.json).
+On DeepSeek through the API runner, the one small command that finished took 25,020 tokens: [details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/journey/check_model_deepseek.json).
 
 ## What it needs
 
 - **Python 3.10 or newer.**
-- **Memory:** about 750 MB for a typical command with 22 roles, because the company shares one embedding process. The most measured in a real command was 829 MB. Having every role's server open at once takes about 2.7 GB. [Measured on Windows 11](https://github.com/goranai/try-professional/blob/main/docs/research/memory/README.md). It waits until 1.8 GB is free before starting, and that includes a 1 GB safety margin. Change it with `TRYPRO_MEMORY_MARGIN_MB`.
+- **Memory:** about 750 MB for a typical command with 22 roles, because the company shares one embedding process. The most measured in a real command was 829 MB. Having every role's server open at once takes about 2.7 GB. [Measured on Windows 11](https://github.com/Try-Pro/try-professional/blob/main/docs/research/memory/README.md). It waits until 1.8 GB is free before starting, and that includes a 1 GB safety margin. Change it with `TRYPRO_MEMORY_MARGIN_MB`.
 
 ## Known limits
 
@@ -341,9 +341,9 @@ On DeepSeek through the API runner, the one small command that finished took 25,
 - **Real tools need care.** Roles can run commands and use the web, so a role can see the folder it runs in. In Claude Code, Claude Code asks you before commands unless you allow them. On the API runner, a command that changes something outside, such as `git push` or `gh issue create`, runs only once a person approves it, and anything else runs without asking. `computer_tools: false` in `trypro.yaml` takes the shell and the web away.
 - **A follow-up is only as good as the model.** It's told to answer only when an answer is needed, and every answer waits for your approval, so read what it would post.
 - **It can't check facts without sources.** With no web access, it marks claims as unverified, and leaves placeholders such as `[Bakery name]` or `[ISI PROMO]` for you to fill in.
-- **Reviews aren't proof.** [The test above](https://github.com/goranai/try-professional/blob/main/docs/research/qa_gates/README.md) is small, and a weak reviewer can still approve weak work. They can also be too strict, and send back good work. And a role whose recent work was all approved has only some of its plain work reviewed: one hand-in in three, by default.
+- **Reviews aren't proof.** [The test above](https://github.com/Try-Pro/try-professional/blob/main/docs/research/qa_gates/README.md) is small, and a weak reviewer can still approve weak work. They can also be too strict, and send back good work. And a role whose recent work was all approved has only some of its plain work reviewed: one hand-in in three, by default.
 - **With no token limit, a long job spends what it needs.** Rework costs tokens, and a reasoning model's thinking counts as output. Loop protection stops a role going in circles, but not honest work that's slow. If that matters to you, set limits in `org/org.yaml`. A command that stops at one tells you the exact lines to run: `trypro decide`, and then `/company continue <run-id>`.
-- **Over MCP, token limits run on an estimate.** The server counts what passes through it, and multiplies by 3.3, because that's how much more Claude Code really used across 17 measured commands, from 2.3 to 4.6 times. [How it was measured](https://github.com/goranai/try-professional/blob/main/docs/research/mcp_estimate/README.md). So limits you set for MCP (`mcp_max_tokens_per_small_command`, `mcp_max_tokens_per_run`) are checked against that estimate, while the API runner counts real tokens. `trypro status` shows both. Your client's own limits matter more over MCP.
+- **Over MCP, token limits run on an estimate.** The server counts what passes through it, and multiplies by 3.3, because that's how much more Claude Code really used across 17 measured commands, from 2.3 to 4.6 times. [How it was measured](https://github.com/Try-Pro/try-professional/blob/main/docs/research/mcp_estimate/README.md). So limits you set for MCP (`mcp_max_tokens_per_small_command`, `mcp_max_tokens_per_run`) are checked against that estimate, while the API runner counts real tokens. `trypro status` shows both. Your client's own limits matter more over MCP.
 - **Keep Claude Code's permission prompts on.** Your own session only coordinates through its server, but with every permission on it also has a shell. Approving a company and answering a run's questions refuse anything but a real terminal, and a session with a shell could still change your files, including the company's records. In testing, one with every permission on tried to answer a budget question for its person, which is why those checks exist.
 - **Operator mode over MCP** has one model play every role, so separation there is only procedural. `trypro agents claude-code` doesn't use it.
 - **Indonesian output was read by the owner, a native speaker,** and that's one reader. Other languages haven't been tried on full commands. Retrieval queries in other languages haven't been natively reviewed either.
@@ -352,10 +352,10 @@ On DeepSeek through the API runner, the one small command that finished took 25,
 ## Getting help
 
 - **Something isn't working:** run `trypro doctor`. It says what's wrong and how to fix it.
-- **To report a bug:** [open one](https://github.com/goranai/try-professional/issues/new?template=bug_report.yml), and paste the output of `trypro doctor --report`. It holds versions and check results, and no keys, paths, or names.
-- **Skills for your industry:** [ask here](https://github.com/goranai/try-professional/issues/new?template=skill_request.yml).
-- **Questions, and companies you've built:** [Discussions](https://github.com/goranai/try-professional/discussions).
-- **To help:** [your first pull request](https://github.com/goranai/try-professional/blob/main/CONTRIBUTING.md#your-first-pull-request).
+- **To report a bug:** [open one](https://github.com/Try-Pro/try-professional/issues/new?template=bug_report.yml), and paste the output of `trypro doctor --report`. It holds versions and check results, and no keys, paths, or names.
+- **Skills for your industry:** [ask here](https://github.com/Try-Pro/try-professional/issues/new?template=skill_request.yml).
+- **Questions, and companies you've built:** [Discussions](https://github.com/Try-Pro/try-professional/discussions).
+- **To help:** [your first pull request](https://github.com/Try-Pro/try-professional/blob/main/CONTRIBUTING.md#your-first-pull-request).
 
 ## FAQ
 
@@ -365,7 +365,7 @@ On DeepSeek through the API runner, the one small command that finished took 25,
 
 **What does a command cost?** On a Claude plan, it comes out of your plan's usage. At API list prices, the small commands we measured came to about $0.13 to $0.66, and the largest to $1.67. Rework makes it cost more. See [the tables](#what-it-costs). There's no token limit unless you set one in `org/org.yaml`.
 
-**Which models work?** It has been proven on `claude-sonnet-5-5` through Claude Code, with `claude-haiku-5-5` matching skills. **With every role on Haiku, 0.6.3 finished 21 of 21 runs of seven everyday jobs** in Claude Code, where 0.1.x finished none of 6 commands: its reviewers were right to be strict, and asked for things no answer could give. [Details](https://github.com/goranai/try-professional/blob/main/docs/research/efficiency/README.md). On `deepseek-v4.1-flash-1017`, the same small command finished in one run of three. On `step-5-preview`, 4 of 5 real jobs finished. See [what was tested](#what-was-tested-and-how).
+**Which models work?** It has been proven on `claude-sonnet-5-5` through Claude Code, with `claude-haiku-5-5` matching skills. **With every role on Haiku, 0.6.3 finished 21 of 21 runs of seven everyday jobs** in Claude Code, where 0.1.x finished none of 6 commands: its reviewers were right to be strict, and asked for things no answer could give. [Details](https://github.com/Try-Pro/try-professional/blob/main/docs/research/efficiency/README.md). On `deepseek-v4.1-flash-1017`, the same small command finished in one run of three. On `step-5-preview`, 4 of 5 real jobs finished. See [what was tested](#what-was-tested-and-how).
 
 ## Experimental
 
@@ -391,24 +391,24 @@ trypro run --dry-run "Build a health check endpoint"
 trypro check-model --dry-run
 ```
 
-**Other MCP clients,** such as Cursor and Codex: the server should work with them, and none has been tried. [Setting one up, and what it can't guarantee](https://github.com/goranai/try-professional/blob/main/packages/try-professional/src/try_professional/adapters/mcp/README.md).
+**Other MCP clients,** such as Cursor and Codex: the server should work with them, and none has been tried. [Setting one up, and what it can't guarantee](https://github.com/Try-Pro/try-professional/blob/main/packages/try-professional/src/try_professional/adapters/mcp/README.md).
 
 ## Roadmap
 
-In a rough order, which [your feedback can change](https://github.com/goranai/try-professional/blob/main/docs/roadmap-v0.2.md):
+In a rough order, which [your feedback can change](https://github.com/Try-Pro/try-professional/blob/main/docs/roadmap-v0.2.md):
 
-- **Finishing the three-way benchmark** against a flat swarm and a single agent. [Its design is frozen](https://github.com/goranai/try-professional/blob/main/docs/research/benchmark/DESIGN.md).
-- **Mixed models per role,** such as Haiku for reviewers and Sonnet for the work, measured against all Sonnet and all Haiku. [Its design is written](https://github.com/goranai/try-professional/blob/main/docs/research/mixed_models/DESIGN.md).
+- **Finishing the three-way benchmark** against a flat swarm and a single agent. [Its design is frozen](https://github.com/Try-Pro/try-professional/blob/main/docs/research/benchmark/DESIGN.md).
+- **Mixed models per role,** such as Haiku for reviewers and Sonnet for the work, measured against all Sonnet and all Haiku. [Its design is written](https://github.com/Try-Pro/try-professional/blob/main/docs/research/mixed_models/DESIGN.md).
 - **Quality on cheap models,** through self-refinement.
 - **A Claude Code plugin,** if it can keep roles separate, to make setup shorter.
-- **More runtimes.** Hermes and others. There's no Hermes adapter yet, and `skill-customs`' guide for it hasn't been tried on a real install. ["Add support for <runtime>" issues](https://github.com/goranai/try-professional/issues?q=is%3Aissue+is%3Aopen+label%3Aadapter) are open to anyone.
+- **More runtimes.** Hermes and others. There's no Hermes adapter yet, and `skill-customs`' guide for it hasn't been tried on a real install. ["Add support for <runtime>" issues](https://github.com/Try-Pro/try-professional/issues?q=is%3Aissue+is%3Aopen+label%3Aadapter) are open to anyone.
 - **Dreaming,** where a company consolidates what it learned.
 
 ## Learn more
 
-- [Architecture](https://github.com/goranai/try-professional/blob/main/docs/architecture.md)
-- [The MCP adapter, and what it can and can't guarantee](https://github.com/goranai/try-professional/blob/main/packages/try-professional/src/try_professional/adapters/mcp/README.md)
-- [Example: a YouTube Shorts studio](https://github.com/goranai/try-professional/blob/main/examples/youtube-shorts-studio/README.md), on the experimental API runner
-- [Changelog](https://github.com/goranai/try-professional/blob/main/CHANGELOG.md), [contributing](https://github.com/goranai/try-professional/blob/main/CONTRIBUTING.md), and [security](https://github.com/goranai/try-professional/blob/main/SECURITY.md)
+- [Architecture](https://github.com/Try-Pro/try-professional/blob/main/docs/architecture.md)
+- [The MCP adapter, and what it can and can't guarantee](https://github.com/Try-Pro/try-professional/blob/main/packages/try-professional/src/try_professional/adapters/mcp/README.md)
+- [Example: a YouTube Shorts studio](https://github.com/Try-Pro/try-professional/blob/main/examples/youtube-shorts-studio/README.md), on the experimental API runner
+- [Changelog](https://github.com/Try-Pro/try-professional/blob/main/CHANGELOG.md), [contributing](https://github.com/Try-Pro/try-professional/blob/main/CONTRIBUTING.md), and [security](https://github.com/Try-Pro/try-professional/blob/main/SECURITY.md)
 
 MIT licensed. No telemetry. Keys come from environment variables, and are never logged.

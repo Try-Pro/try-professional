@@ -72,7 +72,7 @@ It compares how many commands finish, the rounds of rework, false alarms on clea
 
 ## 5. Hermes adapter
 
-**Why.** It was an original target, and brings the company to people on another runtime. `skill-customs` also has a guide for it that has never been tried on a real install. [An issue is open](https://github.com/goranai/try-professional/issues?q=is%3Aissue+label%3Aadapter+Hermes).
+**Why.** It was an original target, and brings the company to people on another runtime. `skill-customs` also has a guide for it that has never been tried on a real install. [An issue is open](https://github.com/Try-Pro/try-professional/issues?q=is%3Aissue+label%3Aadapter+Hermes).
 
 **How.** An adapter on the same interface, a journey on a real install in a throwaway profile, and a plain statement of what isolation it can and can't hold. It's a good candidate for an outside contributor.
 

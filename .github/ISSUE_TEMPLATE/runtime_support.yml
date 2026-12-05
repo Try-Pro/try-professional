@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Claude Code is the only runtime this release stands behind. Check the [open requests](https://github.com/goranai/try-professional/issues?q=is%3Aissue+is%3Aopen+label%3Aadapter) first, and add a thumbs-up to one that fits, because that's how we see demand.
+        Claude Code is the only runtime this release stands behind. Check the [open requests](https://github.com/Try-Pro/try-professional/issues?q=is%3Aissue+is%3Aopen+label%3Aadapter) first, and add a thumbs-up to one that fits, because that's how we see demand.
   - type: input
     id: runtime
     attributes:

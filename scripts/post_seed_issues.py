@@ -15,7 +15,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_REPO = "goranai/try-professional"
+DEFAULT_REPO = "Try-Pro/try-professional"
 LABEL_COLOR = "0e8a16"
 
 
