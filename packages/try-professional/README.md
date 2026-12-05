@@ -1,11 +1,5 @@
 # Try Professional
 
-Each run has an engine-owned scratch folder outside its workspace for clones, virtualenvs and temporary files.
-Roles receive its path in their prompt and as `TRYPRO_RUN_SCRATCH` in step environments. Scratch is never listed,
-exported or copied into later runs. The engine deletes it when the run completes, fails or is cancelled and records
-the outcome in the audit. Set `keep_run_scratch: true` in `trypro.yaml` to keep it for inspection; retention is
-also audited and does not include scratch in transfers. Cleanup is never a role's task.
-
 [![PyPI](https://img.shields.io/pypi/v/try-professional)](https://pypi.org/project/try-professional/)
 [![CI](https://github.com/goranai/try-professional/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/goranai/try-professional/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/goranai/try-professional)](LICENSE)
@@ -260,6 +254,7 @@ deliverables/<run-id>/index.md, and an audit log
 3. **Roles.** Approving, in a folder `trypro setup claude-code` set up, writes one subagent per role. Each has Claude Code's own tools, and a server bound to that role, which gives it only its own assignment, memory, and skills. `trypro agents claude-code` writes them again after a company changes.
 4. **Commands.** Your session only coordinates. It can see who's next, and it can't read an assignment or submit anything. A small command goes straight to one role, and a large one is planned by department heads.
 5. **Memory.** Roles keep their own memory, and later commands get the finished work of earlier ones.
+6. **Scratch.** Each run gets a scratch folder outside its workspace, for clones, virtualenvs and temporary files. Roles get its path in their prompt and as `TRYPRO_RUN_SCRATCH` in step environments. It is never listed, exported or copied into later runs. The engine deletes it when the run completes, fails or is cancelled, and records that in the audit. Cleanup is never a role's task. To keep it for inspection, set `keep_run_scratch: true` in `trypro.yaml`. Keeping it is audited too, and scratch is never included in transfers.
 
 ## What was tested, and how
 
